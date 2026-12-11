@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Mindot - 감정이 정리되지 않았어도, 한 문장으로 기록을 시작합니다">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f7fd"/><stop offset="1" stop-color="#dbe6fa"/></linearGradient></defs>
+  <rect width="1200" height="300" rx="24" fill="url(#bg)"/>
+  <circle cx="1130" cy="30" r="120" fill="#1c5ed0" opacity="0.10"/>
+  <circle cx="60" cy="290" r="90" fill="#1c5ed0" opacity="0.10"/>
+  <g transform="translate(360.0,38)">
+<circle cx="54" cy="58" r="52" fill="#1c5ed0"/>
+<circle cx="34" cy="44" r="9" fill="#ffffff" opacity="0.55"/>
+<circle cx="56" cy="34" r="7" fill="#ffffff" opacity="0.7"/>
+<circle cx="76" cy="48" r="10" fill="#ffffff" opacity="0.85"/>
+<circle cx="44" cy="72" r="8" fill="#ffffff" opacity="0.7"/>
+<circle cx="68" cy="78" r="12" fill="#ffffff"/>
+<circle cx="68" cy="78" r="5" fill="#f2b33a"/>
+</g>
+  <g font-family="'Pretendard','Segoe UI','Apple SD Gothic Neo','Malgun Gothic',Arial,sans-serif">
+    <text x="500.0" y="132" font-size="92" font-weight="800" fill="#122b57" textLength="340" lengthAdjust="spacingAndGlyphs">Mindot</text>
+    <text x="600" y="189" font-size="30" font-weight="600" fill="#3c5175" text-anchor="middle">감정이 정리되지 않았어도, 한 문장으로 기록을 시작합니다</text>
+    <rect x="281.6" y="222" width="150.3" height="48" rx="24" fill="#ffffff" stroke="#cfdcf5" stroke-width="2"/><text x="356.8" y="253" font-size="21" font-weight="700" fill="#174aa3" text-anchor="middle">AI 감정 기록</text><rect x="449.9" y="222" width="164.2" height="48" rx="24" fill="#ffffff" stroke="#cfdcf5" stroke-width="2"/><text x="532.0" y="253" font-size="21" font-weight="700" fill="#174aa3" text-anchor="middle">CBT 성찰 대화</text><rect x="632.1" y="222" width="158.3" height="48" rx="24" fill="#ffffff" stroke="#cfdcf5" stroke-width="2"/><text x="711.2" y="253" font-size="21" font-weight="700" fill="#174aa3" text-anchor="middle">패턴 인사이트</text><rect x="808.4" y="222" width="110.0" height="48" rx="24" fill="#ffffff" stroke="#cfdcf5" stroke-width="2"/><text x="863.4" y="253" font-size="21" font-weight="700" fill="#174aa3" text-anchor="middle">PWA</text>
+  </g>
+</svg>
